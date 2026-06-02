@@ -34,6 +34,7 @@ Stay updated with the latest AI research tools and methodologies that fall under
 - [Elicit](https://elicit.org/) - AI-powered literature review and research automation.
 - [PaperQA](https://github.com/Future-House/paper-qa) - AI-driven paper-based Q&A system for research.
 - [ResearchRabbit](https://www.researchrabbit.ai/) - AI tool for discovering and tracking academic papers.
+- [FigPad](https://figpad.ai/) - AI workspace that helps researchers create scientific figures from prompts, sketches, or reference images, with editable SVG/PPTX export.
 - [CAMEL](https://github.com/lightaime/camel) - Cooperative AI agents working on research-driven tasks.
 - [MetaGPT](https://github.com/geekan/MetaGPT) - Multi-agent framework for collaborative AI research.
 
@@ -59,4 +60,3 @@ We welcome contributions! If you know of a tool, dataset, or research agent that
 ### License
 
 [Apache License 2.0](LICENSE)
-
